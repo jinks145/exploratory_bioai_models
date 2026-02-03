@@ -7,6 +7,8 @@ import requests
 from pathlib import Path
 from tqdm import tqdm
 
+import utils.transport
+import utils.session
 # Create data directory
 DATA_DIR = Path("data/raw/GSE270494")
 DATA_DIR.mkdir(parents=True, exist_ok=True)
